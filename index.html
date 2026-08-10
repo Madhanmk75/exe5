@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Static Website</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div>
+        <h1>Bright Studio</h1>
+        <p>A clean, responsive static website built for your project.</p>
+      </div>
+      <button id="themeToggle" class="button">Switch Theme</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Welcome to your new website</h2>
+      <p>Fast, accessible, and easy to customize. Use this page as your starting point.</p>
+      <a href="#about" class="button button-primary">Learn more</a>
+    </section>
+
+    <section id="about" class="features">
+      <article class="feature-card">
+        <h3>Responsive design</h3>
+        <p>Looks great on desktop, tablet, and mobile devices without extra setup.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Modern styling</h3>
+        <p>Simple layout with a polished look that you can easily adapt to your content.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Ready to customize</h3>
+        <p>Add your own text, images, and sections to make this site your own.</p>
+      </article>
+    </section>
+
+    <section class="contact-section">
+      <h2>Get in touch</h2>
+      <p>Send a quick message to see the site in action.</p>
+      <form id="contactForm" class="contact-form">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="Write a short message" required></textarea>
+        </label>
+        <button type="submit" class="button button-primary">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Bright Studio. Built with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
